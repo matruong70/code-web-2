@@ -1,0 +1,27 @@
+@font-face{font-family:'RobotoVN';src:url('../fonts/Roboto-VN.woff') format('woff');font-weight:100 900;font-display:swap}
+:root{--brand:#2e7d32;--dk:#1b5e20;--bg:#f3f8f2;--line:#dcebdc;--ink:#1f2d22;--mute:#5f7366}
+*{box-sizing:border-box}body{margin:0;font:14px/1.5 'RobotoVN',Roboto,Arial,sans-serif;background:var(--bg);color:var(--ink);display:flex;min-height:100vh}
+a{color:inherit;text-decoration:none}.sb{width:240px;background:var(--dk);color:#d7ecd8;display:flex;flex-direction:column;padding:18px 12px;position:sticky;top:0;height:100vh}
+.brand{font-weight:800;font-size:15px;color:#fff;padding:4px 10px 18px}.bl{display:flex;gap:10px;align-items:center;line-height:1.2}.bl small{margin-top:2px}.brand small{display:block;font-weight:500;color:#a5d6a7;font-size:12px;letter-spacing:.08em;text-transform:uppercase}
+.sb nav a{display:flex;justify-content:space-between;align-items:center;padding:10px 12px;border-radius:10px;font-weight:600;margin-bottom:2px}.sb nav a:hover{background:#ffffff14}.sb nav a.on{background:#fff;color:var(--dk)}
+.pill{background:#f9a825;color:#222;border-radius:999px;font-size:12px;padding:0 8px;font-weight:800}
+.sb-foot{margin-top:auto;font-size:13px;padding:0 6px}.me{margin:14px 0 8px;color:#fff;font-weight:600}.me small{color:#a5d6a7;font-weight:400}
+.out{width:100%;background:#ffffff1a;color:#fff;border:0;border-radius:10px;padding:9px;font-weight:700;cursor:pointer}.out:hover{background:#ffffff33}
+.mn{flex:1;padding:26px 30px;min-width:0}h1{margin:0 0 18px;font-size:24px;color:var(--dk)}h2{font-size:15px;margin:0 0 12px}
+.flash{padding:12px 16px;border-radius:10px;margin-bottom:16px;font-weight:600}.flash.ok{background:#e3f3e8;color:#14532d}.flash.bad{background:#fdecea;color:#8c1d18}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:14px;margin-bottom:18px}
+.card,.box,.tbl{background:#fff;border:1px solid var(--line);border-radius:14px}.card{padding:16px 18px;display:block}.card small{color:var(--mute);font-weight:600}
+.card b{display:block;font-size:30px;line-height:1.2;color:var(--dk)}.card em{font-size:12px;color:var(--mute);font-style:normal}.card.warn{background:#fff8e6;border-color:#f3d98a}
+.two-col{display:grid;grid-template-columns:1fr 1fr;gap:14px}.box{padding:18px}.mute{color:var(--mute)}
+.bar{display:grid;grid-template-columns:130px 1fr 36px;align-items:center;gap:10px;margin:8px 0;font-size:13px}.bar i{display:block;height:10px;background:var(--brand);border-radius:6px;min-width:3px}.bar b{text-align:right}
+.tbl{overflow-x:auto}table{width:100%;border-collapse:collapse}th{text-align:left;font-size:12px;color:var(--mute);text-transform:uppercase;letter-spacing:.04em}
+th,td{padding:11px 14px;border-bottom:1px solid var(--line);vertical-align:middle}tr:last-child td{border-bottom:0}td small,small{color:var(--mute)}.r{text-align:right}
+.btn{display:inline-block;background:var(--brand);color:#fff;border:0;border-radius:9px;padding:9px 16px;font:700 13px 'RobotoVN',Roboto,Arial,sans-serif;cursor:pointer}.btn:hover{background:var(--dk)}
+.btn.sm{padding:6px 12px;font-size:12px}.btn.ghost{background:#e8f5e9;color:var(--dk)}.btn.red{background:#fdecea;color:#8c1d18}.btn:disabled{opacity:.4;cursor:not-allowed}
+.act{display:flex;gap:6px;justify-content:flex-end;flex-wrap:wrap}.act form{display:flex;gap:6px;margin:0}
+.filter{display:flex;gap:8px;margin-bottom:14px;flex-wrap:wrap}input,select{padding:9px 12px;border:1px solid #cfe0d0;border-radius:9px;font:14px 'RobotoVN',Roboto,Arial,sans-serif;background:#fff}.filter input{min-width:220px}.sm-in{width:150px;padding:6px 10px;font-size:13px}
+.tabs{display:flex;gap:6px;margin-bottom:14px;flex-wrap:wrap}.tabs a{padding:8px 14px;border-radius:999px;background:#fff;border:1px solid var(--line);font-weight:600}.tabs a.on{background:var(--dk);color:#fff}.tabs em{font-style:normal;opacity:.7}
+.bulkbar{display:flex;gap:8px;margin-bottom:10px}.bd{display:inline-block;padding:3px 10px;border-radius:999px;font-size:12px;font-weight:700}
+.bd.ok{background:#e3f3e8;color:#14532d}.bd.warn{background:#fff3d6;color:#8a5a00}.bd.bad{background:#fdecea;color:#8c1d18}
+@media(max-width:900px){body{display:block}.sb{position:static;width:auto;height:auto}.two-col{grid-template-columns:1fr}.mn{padding:18px}}
+*,body,input,select,textarea,button{font-family:'RobotoVN',Roboto,Arial,sans-serif!important}
