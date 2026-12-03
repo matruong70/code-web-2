@@ -1,0 +1,24 @@
+KHU QUẢN TRỊ NÔNG SẢN TUYÊN QUANG
+=================================
+
+CÀI ĐẶT (XAMPP)
+1. Nếu thư mục  nongsan/admin  đang có file cũ, đổi tên thành  admin_cu  để giữ lại bản sao lưu.
+2. Giải nén gói này vào thư mục  nongsan/  (sẽ có  nongsan/admin/  và  nongsan/uploads/.htaccess).
+   Nếu đã có thư mục uploads/ thì chỉ cần thêm file .htaccess vào đó.
+3. Mở  http://localhost/nongsan/admin/login.php  (nếu chưa có tài khoản sẽ tự chuyển tới trang cài đặt). Sau khi vào, mở  admin/seed.php  để nạp 40 mặt hàng mẫu.
+   Tạo tài khoản quản trị viên đầu tiên (mật khẩu tối thiểu 8 ký tự). Bước này tự tạo các bảng:
+   admin_users, admin_activity, reviews, post_images (nếu chưa có). Không đụng tới bảng cũ.
+4. Sau khi cài xong, nên xóa file  admin/setup.php  (trang này tự khóa khi đã có quản trị viên).
+
+PHÂN QUYỀN
+- Biên tập viên: thêm/sửa sản phẩm, bài viết; duyệt/ẩn/từ chối nội dung.
+- Quản trị viên: thêm quyền xóa, quản lý danh mục, tài khoản quản trị, xem nhật ký thao tác.
+
+QUY ƯỚC TRẠNG THÁI (cột status)
+- Sản phẩm, bài viết, đánh giá, câu trả lời:  0 = chờ duyệt   1 = hiển thị   2 = ẩn / từ chối
+  Website hiện chỉ hiển thị các mục có status = 1.
+
+LƯU Ý
+- Trang quản trị dùng phiên đăng nhập riêng (cookie "nsadmin"), độc lập với đăng nhập của website.
+- Ảnh tải lên được lưu ở  nongsan/uploads/  (JPG/PNG/WebP, tối đa 5 MB mỗi ảnh).
+- Cần PHP 7.4 trở lên, MySQL/MariaDB.
